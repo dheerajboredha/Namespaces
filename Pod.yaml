@@ -8,6 +8,9 @@ metadata:
     myapp: "eks<url>"
     sonarqube: "https://sonar.io/project-key.enable"
   namespace: prod-team
+# kubectl config set-context --current --namespace=prod-team(pod name) --> shift to the certain namespace
+# kubectl config view --> to check the namepsce which is active
+# kubectl describe pod ann-pod(pod name) --> details of pod
 spec:
   containers:
     - name: ann-con 
